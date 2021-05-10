@@ -1,0 +1,34 @@
+levelmax: 100
+levelstart: 1
+anouncelevelup: false
+UI:
+  level: 34101
+  experience: 34102
+  missions: 34103
+  missioncount: 34104
+timesystem:
+  enable: true
+  expperminute: 10
+  expperpayday: 2000
+  islevelmultiple: false
+missionsystem:
+  enable: true
+experiencesystem:
+  enable: true
+  customexplevel: true
+  expmultiple: 2000
+  customexp:
+    tree: 10
+    zombie: 100
+    megazombie: 1000
+    player: 200
+    playerhead: 300
+    aid: 10
+    structure: 150
+    barricade: 100
+    vehicle: 100
+    food: 0
+    water: 0
+    craft: 20
+    item: 20
+    isItems: true
